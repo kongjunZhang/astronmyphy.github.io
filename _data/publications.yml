@@ -31,7 +31,7 @@
   year: 2021
   selected: true
   award: "ESI Highly Cited Paper"
-  citations: "1900+"
+  citations: 1560
   google_scholar_id: "Y0pCki6q_DkC"
   links:
     paper: "https://link.springer.com/article/10.1007/s11263-021-01515-2"
@@ -45,7 +45,7 @@
   venue_full: "IEEE Conference on Computer Vision and Pattern Recognition"
   year: 2021
   selected: true
-  citations: "600+"
+  citations: 401
   google_scholar_id: "WF5omc3nYNoC"
   links:
     paper: "https://openaccess.thecvf.com/content/CVPR2021/html/Yu_Lite-HRNet_A_Lightweight_High-Resolution_Network_CVPR_2021_paper.html"
@@ -60,7 +60,7 @@
   year: 2018
   selected: true
   award: "ECCV 2018 Top-10 Influential Papers"
-  citations: "3700+"
+  citations: 2629
   google_scholar_id: "UeHWp8X0CEIC"
   links:
     paper: "https://openaccess.thecvf.com/content_ECCV_2018/html/Changqian_Yu_BiSeNet_Bilateral_Segmentation_ECCV_2018_paper.html"
