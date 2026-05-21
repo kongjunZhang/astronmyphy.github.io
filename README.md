@@ -249,7 +249,6 @@ The workflow is defined in `.github/workflows/deploy.yml`. No manual steps neede
 
 ## Notes
 
-- **No CV/resume file** in the repo — intentionally excluded for privacy
 - **Images**: Publication preview images go in `assets/img/publication_preview/`; timeline logos go in `assets/img/logos/`; bio photo is `assets/img/bio_pic.jpg`
 - **Career timeline is the source of truth**: Experience content lives in `_data/about.yml` (`timeline` section), not in a separate projects page
 - **Language auto-redirect**: First-time visitors with Chinese browser locale are redirected to `/zh/` for whitelisted pages (configured in `main.js`)
