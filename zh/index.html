@@ -27,6 +27,7 @@ permalink: /zh/
       <li class="oss-item">
         <a href="{{ repo.url }}" class="oss-item__name" target="_blank" rel="noopener">{{ repo.name }}</a>
         {% if repo.paper %}<a href="{{ repo.paper }}" class="oss-item__link" target="_blank" rel="noopener">[paper]</a>{% endif %}
+        {% if repo.demo %}<a href="{{ repo.demo }}" class="oss-item__link" target="_blank" rel="noopener">[demo]</a>{% endif %}
         <span class="oss-item__sep">—</span>
         <span class="oss-item__desc">{% if repo.desc[lang] %}{{ repo.desc[lang] }}{% else %}{{ repo.desc }}{% endif %}</span>
       </li>

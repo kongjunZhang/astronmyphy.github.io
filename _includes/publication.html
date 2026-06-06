@@ -41,6 +41,9 @@
       {% if include.pub.links.code %}
         <a href="{{ include.pub.links.code }}" class="link-btn">{{ tp.code }}</a>
       {% endif %}
+      {% if include.pub.links.demo %}
+        <a href="{{ include.pub.links.demo }}" class="link-btn">{{ tp.demo | default: "Demo" }}</a>
+      {% endif %}
     </div>
   </div>
 </div>

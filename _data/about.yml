@@ -94,6 +94,13 @@ hiring:
 
 # Open-source projects — displayed as a simple list
 open_source:
+  - name: "CoTyle"
+    url: "https://github.com/Kwai-Kolors/CoTyle"
+    demo: "https://huggingface.co/spaces/Kwai-Kolors/CoTyle"
+    desc:
+      en: "CVPR 2026 Award Candidate. Open-source code-to-style image generation with a discrete style space."
+      zh: "CVPR 2026 Award Candidate。基于离散风格空间的开源 code-to-style 图像生成方法。"
+
   - name: "VQRAE"
     url: "https://github.com/KlingAIResearch/VQRAE"
     paper: "https://arxiv.org/abs/2511.23386"

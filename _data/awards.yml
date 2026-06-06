@@ -1,4 +1,8 @@
 awards:
+  - year: 2026
+    en: "[CoTyle] CVPR 2026 Award Candidate ([Code](https://github.com/Kwai-Kolors/CoTyle) · [Demo](https://huggingface.co/spaces/Kwai-Kolors/CoTyle) · [Kling official announcement](https://mp.weixin.qq.com/s/cvGDskWf_XkOuFSsXQNOdQ))"
+    zh: "[CoTyle] 入选 CVPR 2026 Award Candidate（[代码](https://github.com/Kwai-Kolors/CoTyle) · [Demo](https://huggingface.co/spaces/Kwai-Kolors/CoTyle) · [可灵公众号宣传稿](https://mp.weixin.qq.com/s/cvGDskWf_XkOuFSsXQNOdQ)）"
+    highlight: true
   - year: 2025
     en: "Second Prize of Natural Science Award, Science and Technology Award of Chinese Institute of Electronics"
     zh: "中国电子学会科学技术奖——自然科学奖二等奖"

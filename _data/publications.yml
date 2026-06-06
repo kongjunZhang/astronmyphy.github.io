@@ -1,3 +1,17 @@
+- key: "liu2026cotyle"
+  title: "A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space"
+  authors: "Huijie Liu, Shuhao Cui, Haoxiang Cao, Shuai Ma, Kai Wu†, Guoliang Kang†"
+  venue: "CVPR"
+  venue_full: "IEEE Conference on Computer Vision and Pattern Recognition"
+  year: 2026
+  selected: true
+  award: "CVPR 2026 Award Candidate"
+  links:
+    paper: "https://cvpr.thecvf.com/virtual/2026/oral/40271"
+    arxiv: "2511.10555"
+    code: "https://github.com/Kwai-Kolors/CoTyle"
+    demo: "https://huggingface.co/spaces/Kwai-Kolors/CoTyle"
+
 - key: "fei2024scaling"
   title: "Scaling Diffusion Transformers to 16 Billion Parameters"
   authors: "Zhengcong Fei, Mingyuan Fan, <strong>Changqian Yu</strong>, Debang Li, Junshi Huang"
