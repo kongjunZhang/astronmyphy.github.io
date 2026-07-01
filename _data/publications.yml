@@ -11,7 +11,7 @@
     arxiv: "2511.10555"
     code: "https://github.com/Kwai-Kolors/CoTyle"
     demo: "https://huggingface.co/spaces/Kwai-Kolors/CoTyle"
-
+  citations: 0
 - key: "fei2024scaling"
   title: "Scaling Diffusion Transformers to 16 Billion Parameters"
   authors: "Zhengcong Fei, Mingyuan Fan, <strong>Changqian Yu</strong>, Debang Li, Junshi Huang"
@@ -46,7 +46,7 @@
   year: 2021
   selected: true
   award: "ESI Highly Cited Paper"
-  citations: 1592
+  citations: 1618
   google_scholar_id: "Y0pCki6q_DkC"
   links:
     paper: "https://link.springer.com/article/10.1007/s11263-021-01515-2"
@@ -60,7 +60,7 @@
   venue_full: "IEEE Conference on Computer Vision and Pattern Recognition"
   year: 2021
   selected: true
-  citations: 405
+  citations: 412
   google_scholar_id: "WF5omc3nYNoC"
   links:
     paper: "https://openaccess.thecvf.com/content/CVPR2021/html/Yu_Lite-HRNet_A_Lightweight_High-Resolution_Network_CVPR_2021_paper.html"
@@ -75,7 +75,7 @@
   year: 2018
   selected: true
   award: "ECCV 2018 Top-10 Influential Papers"
-  citations: 2670
+  citations: 2700
   google_scholar_id: "UeHWp8X0CEIC"
   links:
     paper: "https://openaccess.thecvf.com/content_ECCV_2018/html/Changqian_Yu_BiSeNet_Bilateral_Segmentation_ECCV_2018_paper.html"
