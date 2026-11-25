@@ -120,6 +120,35 @@
   color: var(--text-tertiary);
 }
 
+.awards-item__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.awards-item__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.18rem;
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-secondary) !important;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-decoration: none !important;
+  transition: color $transition-fast, border-color $transition-fast, background $transition-fast;
+
+  &:hover {
+    color: var(--accent) !important;
+    border-color: var(--accent);
+    background: var(--accent-light);
+  }
+}
+
 @media (max-width: 640px) {
   .awards-section {
     grid-template-columns: 1fr;

@@ -59,15 +59,15 @@ signature_models:
     url: "https://klingai.com/release-note/release-notes/Kling_Image_4?type=dialog"
     featured: true
     summary:
-      en: "Kling AI's flagship visual foundation model built on a **single-Transformer unified understanding-and-generation architecture** — moving beyond stitched LLM-plus-diffusion pipelines to fuse world knowledge, structured visual grammar (**15K-token** prompts, up to **10 references**), and a **native Agentic visual hub** in one context. Delivers **native 8K** photorealism, **2,000-character** multilingual typography (70+ fonts), **10-shot coherent series**, and layered long-canvas design. Ranked **#1 among Chinese labs** on both Artificial Analysis leaderboards (**+255 / +229 Elo** generational leap over 3.0 Omni)."
-      zh: "可灵全新一代**原生理解生成统一架构**图像基座模型——告别传统“语言模型拼接扩散模型”的割裂范式，以单一 Transformer 熔铸世界知识、**15K 超长上下文**（支持 **10 图参考**）与**原生 Agentic 视觉中枢**。支持 **原生 8K** 超高清直出、单图 **2,000 字**多语种排版（70+ 款字体）、单次 **10 张连贯组图**与长图分图层编辑；在 Artificial Analysis 文生图与图像编辑双榜稳居**国内第 1**，较 3.0 Omni 实现 **+255 / +229 Elo** 的代际跨越。"
+      en: "Kling AI's flagship visual foundation model built on a **single-Transformer unified understanding-and-generation architecture** — fusing world knowledge, structured visual grammar (**15K-token** prompts, up to **10 references**), and a **native Agentic visual hub** in one context. Delivers **native 8K** photographic realism, **2,000-character** typography across **7 languages** (70+ preset fonts), **110+ color-grading tones** with reference lighting extraction, **10-shot coherent series**, and layered long-canvas editing — available via Kling Creative Studio and API. The **first Chinese image model to reach the global Top 10 on both Artificial Analysis leaderboards** (**#1 CN**, **+256 / +229 Elo** leap over 3.0 Omni, jumping from outside #80 to **#4 Global** in UI/UX Design)."
+      zh: "可灵全新一代**原生理解生成统一架构**图像基座模型——告别传统“语言模型拼接扩散模型”的割裂范式，以单一 Transformer 熔铸世界知识、**15K 超长上下文**（支持 **10 图参考**）与**原生 Agentic 视觉中枢**。支持 **原生 8K** 相机级直出、**7 种语言**单图 **2,000 字**精准排版（70+ 款字体）、**110+ 预设影调**与参考图光影提取、单次 **10 张连贯组图**与长图分图层编辑，同步面向 Kling Creative Studio 与企业级 API 开放。成为**首个同时跻身 Artificial Analysis 文生图与图像编辑双榜全球前十的中国图像模型**（双榜**国内第 1**，较 3.0 Omni 实现 **+256 / +229 Elo** 代际跃升，UI/UX 设计场景跃居**全球第 4**）。"
     capabilities:
       - en: "Unified Single-Transformer"
         zh: "原生理解生成统一架构"
       - en: "Native 8K Ultra-HD"
         zh: "原生 8K 超高清直出"
-      - en: "15K Context · 2,000-Char Typography"
-        zh: "15K 上下文 · 2000字排版"
+      - en: "15K Context · 7-Lang 2K-Char Text"
+        zh: "15K 上下文 · 7语种 2000字排版"
       - en: "10-Shot Coherent Series"
         zh: "10图连贯组图 · 长图分层编辑"
       - en: "Native Agentic Visual Hub"
@@ -85,8 +85,47 @@ signature_models:
           zh: "AA 文生图榜单"
         rank: "#7 Global · #1 CN"
         rank_zh: "全球 #7 · 国内 #1"
-        score: "1180 Elo"
+        score: "1181 Elo"
         url: "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      - label:
+          en: "AA UI/UX Design (T2I)"
+          zh: "AA UI/UX 设计场景"
+        rank: "#4 Global"
+        rank_zh: "全球 #4"
+        score: "from >#80"
+        url: "https://x.com/ArtificialAnlys/status/2123242530489966738"
+    press:
+      - name:
+          en: "Artificial Analysis"
+          zh: "Artificial Analysis"
+        url: "https://x.com/ArtificialAnlys/status/2123242530489966738"
+      - name:
+          en: "USA Today"
+          zh: "USA Today"
+        url: "https://www.usatoday.com/press-release/story/59030/kling-ai-launches-kling-image-4-0-with-photographic-realism-and-native-8k-generation/"
+      - name:
+          en: "Pandaily"
+          zh: "Pandaily"
+        url: "https://pandaily.com/kling-image-4-native-8k-text-coordinated-image-sets"
+      - name:
+          en: "Xinhua"
+          zh: "新华社"
+        url: "https://h.xinhuaxmt.com/vh512/app/13381446"
+      - name:
+          en: "GeekPark"
+          zh: "极客公园"
+        url: "https://www.geekpark.net/news/374144"
+      - name:
+          en: "Zhidx"
+          zh: "智东西"
+        url: "https://mp.weixin.qq.com/s/F3E5_uHXr9lD9OMwrrXxaA"
+    ecosystem:
+      - en: 'Native 8K Dome Art Screening *"Beyond the Interface"* (VACAT × Shenzhen Longgang International Art Center)'
+        zh: '原生 8K 弧形穹幕沉浸艺术展映《界面之外》（瓦卡奖 VACAT × 深圳龙岗国际艺术中心）'
+        url: "https://ycpai.ycwb.com/content/ikimvjjtio/content_54355838.html"
+      - en: "WaytoAGI × Kling Image 4.0 Creative Hackathon"
+        zh: "WaytoAGI × Kling Image 4.0「灵感入镜」创作大赛"
+        url: "https://hackathon.waytoagi.com/c/kling-image4"
     showcase:
       - src: "/assets/img/showcase/t01-cinema-chess.webp"
         pos: "52% 46%"

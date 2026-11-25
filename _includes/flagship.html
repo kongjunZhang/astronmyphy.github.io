@@ -86,6 +86,34 @@
         </div>
       </div>
       {% endif %}
+
+      {% if m.press or m.ecosystem %}
+      {% if lang == "zh" %}{% assign awards_media_url = "/zh/awards/#media" %}{% else %}{% assign awards_media_url = "/awards/#media" %}{% endif %}
+      <div class="flagship-foot">
+        {% if m.press and m.press.size > 0 %}
+        <div class="flagship-foot__row">
+          <span class="flagship-foot__label">{{ t.home.press_label }}</span>
+          <div class="flagship-foot__items">
+            {% for p in m.press %}
+            <a href="{{ p.url }}" class="flagship-foot__link" target="_blank" rel="noopener">{{ p.name[lang] }}</a>{% unless forloop.last %}<span class="flagship-foot__sep" aria-hidden="true">·</span>{% endunless %}
+            {% endfor %}
+            <span class="flagship-foot__sep" aria-hidden="true">·</span>
+            <a href="{{ awards_media_url | relative_url }}" class="flagship-foot__more">{{ t.home.press_more }}</a>
+          </div>
+        </div>
+        {% endif %}
+        {% if m.ecosystem and m.ecosystem.size > 0 %}
+        <div class="flagship-foot__row">
+          <span class="flagship-foot__label">{{ t.home.ecosystem_label }}</span>
+          <div class="flagship-foot__items flagship-foot__items--eco">
+            {% for eco in m.ecosystem %}
+            <a href="{{ eco.url }}" class="flagship-foot__link flagship-foot__link--eco" target="_blank" rel="noopener">{{ eco[lang] | markdownify | remove: '<p>' | remove: '</p>' | strip }} <span aria-hidden="true">↗</span></a>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+      </div>
+      {% endif %}
     </article>
     {% endif %}
   {% endfor %}

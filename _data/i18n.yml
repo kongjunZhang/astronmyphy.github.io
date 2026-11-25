@@ -10,6 +10,9 @@ en:
     gallery_caption: "Curated native outputs · Click any frame to inspect"
     gallery_expand: "Expand Gallery"
     gallery_collapse: "Collapse Gallery"
+    press_label: "Press"
+    press_more: "All press →"
+    ecosystem_label: "Ecosystem"
     selected_publications: "Selected Publications"
     view_all: "View all →"
     news: "News"
@@ -44,12 +47,12 @@ en:
   awards:
     eyebrow: "Recognition"
     title: "Awards & Services"
-    subtitle: "Selected honors, global arena benchmarks, challenge rankings, and academic service."
+    subtitle: "Selected honors, global arena benchmarks, challenge rankings, academic service, and press coverage."
     awards: "Honors & Awards"
     challenges: "Arena & Challenges"
     services: "Academic Services"
     talks: "Selected Talks"
-    media: "Interviews"
+    media: "Press & Interviews"
   footer:
     rights: ""
   error:
@@ -74,6 +77,9 @@ zh:
     gallery_caption: "精选原生直出画册 · 点击任意画面进入暗房浏览"
     gallery_expand: "展开全部作品"
     gallery_collapse: "收起更多作品"
+    press_label: "权威报道"
+    press_more: "全部报道 →"
+    ecosystem_label: "生态落地"
     selected_publications: "代表论文"
     view_all: "查看全部 →"
     news: "动态"
@@ -108,12 +114,12 @@ zh:
   awards:
     eyebrow: "荣誉"
     title: "荣誉与服务"
-    subtitle: "主要学术与技术奖项、国际评测与竞赛成绩、学术服务及受邀报告。"
+    subtitle: "主要学术与技术奖项、国际评测与竞赛成绩、学术服务、受邀报告与媒体报道。"
     awards: "主要荣誉"
     challenges: "榜单与竞赛"
     services: "学术服务"
     talks: "受邀报告"
-    media: "专访交流"
+    media: "媒体报道与专访"
   footer:
     rights: ""
   error:

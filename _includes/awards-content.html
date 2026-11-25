@@ -59,13 +59,24 @@
 </section>
 
 {% if data.media.size > 0 %}
-<section class="awards-section">
+<section class="awards-section" id="media">
   <h2 class="awards-section__title">{{ t.media }}</h2>
   <ul class="awards-list">
     {% for m in data.media %}
     <li class="awards-item">
       <span class="awards-item__year">{{ m.date }}</span>
-      <span class="awards-item__text"><strong>{{ m[lang].outlet }}</strong><span class="awards-item__separator">/</span><a href="{{ m.url }}" target="_blank" rel="noopener"><em>{{ m[lang].title }}</em></a></span>
+      <div class="awards-item__text">
+        {% if m.links and m.links.size > 0 %}
+        <div><strong>{{ m[lang].outlet }}</strong><span class="awards-item__separator">/</span><em>{{ m[lang].title }}</em></div>
+        <div class="awards-item__links">
+          {% for l in m.links %}
+          <a href="{{ l.url }}" class="awards-item__chip" target="_blank" rel="noopener"{% if l.note %} title="{{ l.note[lang] }}"{% endif %}>{{ l.name[lang] }} <span aria-hidden="true">↗</span></a>
+          {% endfor %}
+        </div>
+        {% else %}
+        <strong>{{ m[lang].outlet }}</strong><span class="awards-item__separator">/</span><a href="{{ m.url }}" target="_blank" rel="noopener"><em>{{ m[lang].title }}</em></a>
+        {% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>

@@ -38,8 +38,8 @@ challenges:
     badge:
       en: "#1 CN · Global #6"
       zh: "国内 #1 · 全球 #6"
-    en: "[Artificial Analysis Image Arena](https://artificialanalysis.ai/image/leaderboard/editing) — Image Editing & Text-to-Image ([*Kling Image 4.0*](https://klingai.com/release-note/release-notes/Kling_Image_4?type=dialog))"
-    zh: "[Artificial Analysis 国际图像评测](https://artificialanalysis.ai/image/leaderboard/editing) — 图像编辑 & 文生图双榜（[*Kling Image 4.0*](https://klingai.com/release-note/release-notes/Kling_Image_4?type=dialog)）"
+    en: "[Artificial Analysis Image Arena](https://artificialanalysis.ai/image/leaderboard/editing) — First Chinese image model in the global Top 10 on both Image Editing (#6, 1183 Elo) and Text-to-Image (#7, 1181 Elo), ranking **#4 Global** in [UI/UX Design](https://x.com/ArtificialAnlys/status/2123242530489966738) ([*Kling Image 4.0*](https://klingai.com/release-note/release-notes/Kling_Image_4?type=dialog))"
+    zh: "[Artificial Analysis 国际图像评测](https://artificialanalysis.ai/image/leaderboard/editing) — 首个同时跻身图像编辑（全球 #6，1183 Elo）与文生图（全球 #7，1181 Elo）双榜全球前十的中国图像模型，[UI/UX 设计场景](https://x.com/ArtificialAnlys/status/2123242530489966738)位列**全球第 4**（[*Kling Image 4.0*](https://klingai.com/release-note/release-notes/Kling_Image_4?type=dialog)）"
   - year: 2024
     rank: 1
     en: "Argoverse Challenge 2024 (CVPR), Single-Agent Motion Forecasting"
@@ -129,6 +129,56 @@ talks:
       title: "2018 全景分割挑战赛冠军方案报告"
 
 media:
+  - date: "2026.11"
+    en:
+      outlet: "Kling Image 4.0 Launch Coverage"
+      title: "Native 8K & unified architecture, global Top 10 on both AA arenas (#4 UI/UX Design)"
+    zh:
+      outlet: "Kling Image 4.0 发布报道"
+      title: "原生 8K 与原生理解生成统一架构，双榜跻身 AA 全球前十（UI/UX 设计全球 #4）"
+    links:
+      - name:
+          en: "Artificial Analysis"
+          zh: "Artificial Analysis"
+        note:
+          en: "Leaderboard Spotlight: Kling Image 4.0 Reaches Global Top 10 (#4 in UI/UX Design)"
+          zh: "官方榜单点评：Kling Image 4.0 双榜跻身全球前十，UI/UX 跃升全球 #4"
+        url: "https://x.com/ArtificialAnlys/status/2123242530489966738"
+      - name:
+          en: "USA Today"
+          zh: "USA Today"
+        note:
+          en: "Kling AI Launches Kling Image 4.0 with Photographic Realism and Native 8K Generation"
+          zh: "Kling AI Launches Kling Image 4.0 with Photographic Realism and Native 8K Generation"
+        url: "https://www.usatoday.com/press-release/story/59030/kling-ai-launches-kling-image-4-0-with-photographic-realism-and-native-8k-generation/"
+      - name:
+          en: "Pandaily"
+          zh: "Pandaily"
+        note:
+          en: "Kling AI Launches Kling Image 4.0 With Native 8K and Coordinated Image Sets"
+          zh: "Kling AI Launches Kling Image 4.0 With Native 8K and Coordinated Image Sets"
+        url: "https://pandaily.com/kling-image-4-native-8k-text-coordinated-image-sets"
+      - name:
+          en: "Xinhua News"
+          zh: "新华社"
+        note:
+          en: "Kling AI Launches Next-Generation Image Foundation Model Kling Image 4.0"
+          zh: "可灵AI发布全新 Kling Image 4.0"
+        url: "https://h.xinhuaxmt.com/vh512/app/13381446"
+      - name:
+          en: "GeekPark"
+          zh: "极客公园"
+        note:
+          en: "Kling AI Releases Kling Image 4.0: Native 8K Ultra-HD and Coherent Image Sets"
+          zh: "可灵 AI 发布 Kling Image 4.0：原生 8K 超高清、组图直出，刷新专业图像生成新高度"
+        url: "https://www.geekpark.net/news/374144"
+      - name:
+          en: "Zhidx"
+          zh: "智东西"
+        note:
+          en: "Hands-on Review of Kling Image 4.0: Native 8K Portraits and 10-Shot Visual Storytelling"
+          zh: "首发实测 Kling Image 4.0：直出 8K 写真、一口气拍 10 张大片"
+        url: "https://mp.weixin.qq.com/s/F3E5_uHXr9lD9OMwrrXxaA"
   - date: "2022"
     url: "https://www.bilibili.com/video/BV1VW4y1t7iW/"
     en:
